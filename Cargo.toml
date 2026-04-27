@@ -1,0 +1,12 @@
+[workspace]
+members = [
+    "contracts/escrow",
+    "contracts/conditional_release",
+    "contracts/timelock",
+    "contracts/subscription",
+    "shared",
+]
+resolver = "2"
+
+[workspace.dependencies]
+soroban-sdk = { version = "21.0.0", features = ["testutils"] }
